@@ -9,7 +9,7 @@
 ![line qr](https://www.img.live/images/2018/10/02/fFO29I.png)
 
 ## การใช้งานเบื้องต้น
-* การติดตั้ง
+* [การติดตั้ง](https://github.com/nattapatee/central-logger/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87)
 * การกำหนดค่า Connection
 * การกำหนดค่า อีเมล์หลัก
 * การกำหนดค่า LineToken
